@@ -135,12 +135,25 @@ article {
   min-width: 0;
 }
 
-.product-name {
+.home-copy h1 {
   margin: 0 0 var(--space-3xs);
   color: var(--color-ink);
   font-size: var(--text-h2);
   font-weight: 700;
   letter-spacing: -0.02em;
+}
+
+.hero-slogan {
+  min-width: 0;
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: var(--text-display);
+  font-weight: 700;
+  line-height: 1.16;
+  letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
 }
 
 .tabi-figure {
@@ -266,6 +279,23 @@ li + li {
   padding: var(--space-sm) var(--space-md);
   border-left: var(--rule-fine) solid var(--color-accent);
   background: var(--color-surface);
+}
+
+.policy-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2xs) var(--space-sm);
+  margin-top: var(--space-md);
+  font-size: var(--text-sm);
+}
+
+.policy-links strong {
+  flex-basis: 100%;
+}
+
+.policy-links a {
+  white-space: nowrap;
 }
 
 .google-data-note strong {
